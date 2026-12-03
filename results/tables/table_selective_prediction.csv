@@ -1,0 +1,3 @@
+Model,AccNoReject,Threshold,Coverage,AccAccepted,ErrorsPassed,ErrorsCaught
+C0: baseline,92,0.996414661407471,16.6666666666667,100,0,24
+C9: CLAHE + standardization,99.3333333333333,0.706152021884918,97,99.6563573883162,1,1

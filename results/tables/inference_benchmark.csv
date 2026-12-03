@@ -1,0 +1,3 @@
+Device,Forward_ms_median,Forward_ms_mean,Forward_ms_p95,Preprocess_ms_mean,Learnables,ModelMB_single
+cpu,1.77125,1.871095,2.66145,3.029257,98406,0.375389099121094
+gpu,1.6252,1.81865933333333,2.74675,3.029257,98406,0.375389099121094

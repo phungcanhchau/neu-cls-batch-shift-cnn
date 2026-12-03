@@ -1,0 +1,6 @@
+Run,N,Accuracy,Errors,DiffFromCSV,ReportTableIX
+C0_contiguous,300,92,24,0,92
+C1_contiguous,300,98.3333333333333,5,0,98.33
+C9_contiguous,300,99.3333333333333,2,0,99.33
+C0_random,300,98.6666666666667,4,0,98.67
+C9_random,300,99,3,0,99

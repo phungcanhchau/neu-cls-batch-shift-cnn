@@ -1,0 +1,6 @@
+Run,Method,Split,Description,Accuracy,Errors,Recall_Crazing,Recall_Inclusion,Recall_Patches,Recall_Pitted,Recall_Rolled,Recall_Scratches
+C0_contiguous,C0,contiguous,Baseline (no per-image normalization),92,24,100,84,90,96,100,82
+C1_contiguous,C1,contiguous,Per-image standardization,98.3333333333333,5,100,90,100,100,100,100
+C9_contiguous,C9,contiguous,CLAHE + per-image standardization,99.3333333333333,2,100,96,100,100,100,100
+C0_random,C0,random,Baseline (no per-image normalization),98.6666666666667,4,100,100,100,94,100,98
+C9_random,C9,random,CLAHE + per-image standardization,99,3,100,98,100,100,100,96
