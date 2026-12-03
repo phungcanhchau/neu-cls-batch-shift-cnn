@@ -1,0 +1,9 @@
+# NEU-CLS images (copy of the dataset, not redistributed)
+data/*
+!data/README.md
+
+# MATLAB
+*.asv
+*.m~
+*.autosave
+slprj/
